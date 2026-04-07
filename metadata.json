@@ -1,0 +1,5 @@
+{
+  "name": "Smart Food Coach",
+  "description": "A full-stack AI-powered food analysis app that provides health scores, nutritional estimates, and smart dietary advice based on your goals and time of day.",
+  "requestFramePermissions": []
+}
